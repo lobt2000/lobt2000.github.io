@@ -2,6 +2,19 @@ import type { SkillGroup } from './types'
 
 export const skillGroups: SkillGroup[] = [
   {
+    id: 'ai',
+    title: 'AI & LLM',
+    items: [
+      'Gemini API',
+      'Prompt engineering',
+      'Structured JSON output',
+      'Multimodal image generation',
+      'Cursor',
+      'Claude Code',
+      'LLM wiki / agent context',
+    ],
+  },
+  {
     id: 'frameworks',
     title: 'Frameworks',
     items: [
@@ -10,6 +23,7 @@ export const skillGroups: SkillGroup[] = [
       'Next.js',
       'Ionic',
       'Node.js',
+      'NestJS',
       'Fastify',
       'Express',
     ],
@@ -39,12 +53,22 @@ export const skillGroups: SkillGroup[] = [
   {
     id: 'data',
     title: 'Data',
-    items: ['MongoDB', 'PostgreSQL', 'MySQL', 'Supabase', 'Prisma'],
+    items: [
+      'PostgreSQL',
+      'MongoDB',
+      'MySQL',
+      'SQL Server',
+      'Redis',
+      'ClickHouse',
+      'Supabase',
+      'Prisma',
+      'TypeORM',
+    ],
   },
   {
     id: 'delivery',
     title: 'Delivery',
-    items: ['Docker', 'GitHub Actions', 'Azure DevOps', 'AWS', 'Git'],
+    items: ['Docker', 'GitHub Actions', 'Azure DevOps', 'AWS', 'Git', 'CI/CD'],
   },
   {
     id: 'other',
@@ -57,6 +81,8 @@ export const skillGroups: SkillGroup[] = [
       'Firebase',
       'JWT',
       'Medusa',
+      'Shopify',
+      'Stripe',
     ],
   },
 ]

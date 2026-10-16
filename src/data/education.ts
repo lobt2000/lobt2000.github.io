@@ -17,6 +17,6 @@ export const education: EducationData = {
   ],
   languages: [
     { name: 'Ukrainian', level: 'Native' },
-    { name: 'English', level: 'Upper-Intermediate' },
+    { name: 'English', level: 'Upper-Intermediate (B2)' },
   ],
 }

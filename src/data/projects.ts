@@ -4,7 +4,7 @@ export const projects: Project[] = [
   {
     id: 'botsi',
     title: 'Botsi',
-    period: 'February 2025 – January 2026',
+    period: 'February 2025 – August 2026',
     domain: 'SaaS',
     summary:
       'SaaS dashboard for mobile teams to manage monetization — subscriptions, paywalls, pricing models, promotions, analytics, A/B testing, and RBAC — without shipping app updates.',
@@ -13,16 +13,21 @@ export const projects: Project[] = [
       'TypeScript',
       'RxJS',
       'Angular Material',
+      'NestJS',
+      'PostgreSQL',
+      'TypeORM',
+      'Redis',
+      'ClickHouse',
+      'Stripe',
       'REST API',
       'WebSockets',
-      'Jasmine',
-      'CI/CD',
       'AWS',
     ],
     highlights: [
       'Extended Paywall Builder for flexible offer configuration.',
-      'Improved UI responsiveness and load performance.',
-      'Owned PR reviews and Angular architectural improvements.',
+      'Delivered full-stack monetisation features (Angular + NestJS / PostgreSQL / TypeORM).',
+      'Built A/B testing and AI pricing configuration product areas.',
+      'Integrated Stripe, store billing, and ClickHouse-backed analytics.',
     ],
     source: 'work',
     featured: true,
@@ -30,16 +35,15 @@ export const projects: Project[] = [
   {
     id: 'ghouse',
     title: 'GHOUSE',
-    period: '2024 – 2025 · ~1 year',
+    period: 'January 2025 – November 2025',
     domain: 'Config',
     summary:
       'Construction configuration platform connecting building companies with customers — product catalogues, interactive home customization, and real-time project cost calculation.',
-    tech: ['React', 'Next.js', 'Prisma', 'Medusa', 'Supabase'],
+    tech: ['React', 'Next.js', 'MUI', 'Prisma', 'Medusa', 'Supabase'],
     highlights: [
-      'Built end-to-end front-end experiences focused on UX and responsiveness.',
-      'Integrated Medusa for catalogs, pricing, and order workflows.',
-      'Used Supabase for auth, real-time data, and secure configuration storage.',
-      'Enhanced Excel report generation for stakeholder analytics.',
+      'Built the front end — catalogues, interactive home customization and real-time project cost calculation.',
+      'Integrated Medusa commerce workflows and Supabase auth and data.',
+      'Used Prisma on the data layer for configuration and cost flows.',
     ],
     source: 'work',
     featured: true,
@@ -67,6 +71,36 @@ export const projects: Project[] = [
       'Built real-time chat tied to wallet IDs for secure transaction discussion.',
       'Designed PostgreSQL schema with seeding and cascading integrity rules.',
       'Containerized Fastify + Angular with CI lint/test gates.',
+    ],
+    source: 'personal',
+    featured: true,
+  },
+  {
+    id: 'ua-pricewatch',
+    title: 'ua-pricewatch',
+    period: '2026',
+    domain: 'AI',
+    summary:
+      'Paste a product link from a Ukrainian electronics store and the tool finds the same product on other stores to compare prices.',
+    tech: ['Gemini API', 'TypeScript', 'Prompt engineering', 'Structured JSON'],
+    highlights: [
+      'Collects product data from external sites and normalizes it for comparison.',
+      'Uses Gemini API to interpret messy product titles and match the same model across stores with different naming.',
+    ],
+    source: 'personal',
+    featured: true,
+  },
+  {
+    id: 'virtual-try-on',
+    title: 'Virtual Try-On',
+    period: '2026',
+    domain: 'AI',
+    summary:
+      'Upload a photo of yourself and a photo of a garment; the app generates an image of you wearing it, fitted to your body.',
+    tech: ['Multimodal image generation', 'TypeScript', 'Image upload pipeline'],
+    highlights: [
+      'Built the full flow: image upload, request to an image generation model, result display.',
+      'End-to-end multimodal pipeline from user photos to generated try-on output.',
     ],
     source: 'personal',
     featured: true,
@@ -169,12 +203,15 @@ export const projects: Project[] = [
   {
     id: 'wizdi',
     title: 'WIZDI',
-    period: 'Binariks',
+    period: 'July 2026 – Present · Binariks',
     domain: 'Learning',
     summary:
-      'Interactive learning platform for teachers and students — hybrid activities, materials, and iframe integrations from external exercise providers with role-based access.',
+      'Interactive learning platform for teachers and students — hybrid activities, materials, and iframe integrations from external exercise providers with role-based access. Current focus: productionizing AI-generated client prototypes.',
     tech: [
       'Angular',
+      'TypeScript',
+      'Cursor',
+      'Claude Code',
       'ASP.NET Core',
       'Entity Framework Core',
       '.NET',
@@ -186,11 +223,13 @@ export const projects: Project[] = [
       'LRS',
     ],
     highlights: [
-      'Integrated external learning platforms into the core app.',
-      'Built reusable Angular components and UI templates.',
-      'Worked in a cross-functional delivery team.',
+      'Take AI-generated features (Cursor, Claude) to production — structure, types, error handling, APIs, auth, roles and database.',
+      'Bridge vibe-coded prototypes into a stable product for non-technical users.',
+      'Maintain a per-project LLM wiki for shared agent and team context.',
+      'Integrated external learning platforms; built reusable Angular components.',
     ],
     source: 'work',
+    featured: true,
   },
   {
     id: 'aleph',
@@ -263,7 +302,14 @@ const WORK_ORDER = [
   'admin-tool',
 ]
 
-const PET_ORDER = ['money', 'pc-checkers', 'talenttrace', 'kindergarten']
+const PET_ORDER = [
+  'money',
+  'pc-checkers',
+  'ua-pricewatch',
+  'virtual-try-on',
+  'talenttrace',
+  'kindergarten',
+]
 
 export function getWorkProjects(): Project[] {
   const ordered = orderedByIds(WORK_ORDER)
