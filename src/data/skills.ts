@@ -20,6 +20,8 @@ export const skillGroups: SkillGroup[] = [
     items: [
       'Angular',
       'React',
+      'React Native',
+      'Expo',
       'Next.js',
       'Remix',
       'Ionic',

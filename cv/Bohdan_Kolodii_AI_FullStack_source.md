@@ -10,7 +10,7 @@ Lviv, Ukraine · Open to Remote · bkolodiy20013@gmail.com · +38 097 130 2656
 
 ## Summary
 
-Senior Frontend / Full-Stack Engineer with 5+ years of production experience in TypeScript, Angular, React and Node.js. Currently turns AI-generated prototypes from a vibe-coding client into production features on WIZDI, ships Shopify commerce on CardSnacks, and builds LLM-powered tools: cross-site product matching with Gemini API, a multimodal virtual try-on pipeline, and structured catalog scrapers. Works AI-native every day with Cursor and Claude Code, keeping a per-project LLM wiki as shared context for agents and the team.
+Senior Frontend / Full-Stack Engineer with 5+ years of production experience in TypeScript, Angular, React and Node.js. Currently turns AI-generated prototypes from a vibe-coding client into production features on WIZDI, ships Shopify commerce on CardSnacks, builds personal Expo/React Native Android apps (AniTube Personal, grocery-cards), and builds LLM-powered tools: cross-site product matching with Gemini API, a multimodal virtual try-on pipeline, and structured catalog scrapers. Works AI-native every day with Cursor and Claude Code, keeping a per-project LLM wiki as shared context for agents and the team.
 
 ## Skills
 
@@ -18,7 +18,7 @@ Senior Frontend / Full-Stack Engineer with 5+ years of production experience in 
 
 **Languages:** TypeScript, JavaScript, HTML5, CSS3, SCSS/SASS/LESS, Python (basic), C# (basic)
 
-**Front-End:** Angular, React, Next.js, Remix, Ionic, RxJS, NgRx, Redux/RTK, Angular Material, MUI, Polaris, Bootstrap, Web Workers, Chart.js, Amcharts
+**Front-End:** Angular, React, React Native, Expo, Next.js, Remix, Ionic, RxJS, NgRx, Redux/RTK, Angular Material, MUI, Polaris, Bootstrap, Web Workers, Chart.js, Amcharts
 
 **Back-End:** Node.js, NestJS, Fastify, Express, REST, WebSockets, JWT, Firebase, Medusa, Shopify (Admin GraphQL, Liquid, webhooks), Stripe
 
@@ -79,6 +79,16 @@ SaaS monetization platform for mobile teams: subscriptions, paywalls, pricing, p
 - Worked daily in the language of conversion, revenue and A/B experiments alongside product and backend teams.
 - Found and fixed UI performance bottlenecks, improving responsiveness and load time.
 - Reviewed and approved pull requests against Angular best practices.
+
+## Mobile Projects
+
+### AniTube Personal — Anime Tracker (Android)
+Expo · React Native · TypeScript · SQLite · WebView · Notifications  
+Personal sideload app for anitube.in.ua: ongoing tracking, NEW badges, local notifications, WebView watch, history and simple recommendations.
+
+### grocery-cards — Silpo / ATB Loyalty Wallet (Android)
+Expo · React Native · TypeScript · SQLite · SecureStore · OAuth PKCE · QR/barcode  
+Checkout wallet for Silpo + ATB loyalty codes at the till, Silpo OAuth card payload, ATB paste-for-now, SQLite ready for purchase-history sync.
 
 ## AI Projects
 

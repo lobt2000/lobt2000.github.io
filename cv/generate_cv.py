@@ -125,9 +125,10 @@ def main():
         "Senior Frontend / Full-Stack Engineer with 5+ years of production experience in "
         "TypeScript, Angular, React and Node.js. Currently on WIZDI, turns AI-generated "
         "prototypes into production features, and on CardSnacks ships Shopify merchant Admin "
-        "(Polaris), Liquid embeds, webhooks/orders and delivery flows. Builds LLM tools: "
-        "Gemini product matching, multimodal try-on, and structured catalog scrapers. Works "
-        "AI-native with Cursor and Claude Code, keeping a per-project LLM wiki as shared context.",
+        "(Polaris), Liquid embeds, webhooks/orders and delivery flows. Ships Expo/React Native "
+        "Android apps (AniTube Personal, grocery-cards). Builds LLM tools: Gemini product "
+        "matching, multimodal try-on, and structured catalog scrapers. Works AI-native with "
+        "Cursor and Claude Code, keeping a per-project LLM wiki as shared context.",
         size=10,
         space_after=4,
     )
@@ -147,8 +148,8 @@ def main():
     skill_line(
         doc,
         "Front-End: ",
-        "Angular, React, Next.js, Remix, Ionic, RxJS, NgRx, Redux/RTK, Angular Material, MUI, "
-        "Polaris, Bootstrap",
+        "Angular, React, React Native, Expo, Next.js, Remix, Ionic, RxJS, NgRx, Redux/RTK, "
+        "Angular Material, MUI, Polaris, Bootstrap",
     )
     skill_line(
         doc,
@@ -221,6 +222,26 @@ def main():
         "Reviewed and approved pull requests against Angular best practices.",
     ]:
         bullet(doc, item)
+
+    heading(doc, "Mobile Projects")
+    body(doc, "AniTube Personal — Anime Tracker (Android)", size=10, bold=True, space_after=0)
+    body(doc, "Expo · React Native · TypeScript · SQLite · WebView · Notifications", size=9.5, space_after=1)
+    body(
+        doc,
+        "Sideload Expo app for anitube.in.ua: ongoing tracking, NEW badges, local notifications, "
+        "WebView watch, history and simple recommendations.",
+        size=10,
+        space_after=3,
+    )
+    body(doc, "grocery-cards — Silpo / ATB Loyalty Wallet (Android)", size=10, bold=True, space_after=0)
+    body(doc, "Expo · React Native · TypeScript · SQLite · SecureStore · OAuth PKCE · QR/barcode", size=9.5, space_after=1)
+    body(
+        doc,
+        "Checkout wallet with Silpo/ATB loyalty codes at the till, Silpo OAuth card payload, "
+        "ATB paste-for-now, and SQLite ready for purchase-history sync.",
+        size=10,
+        space_after=4,
+    )
 
     heading(doc, "AI Projects")
     body(doc, "ua-pricewatch — Cross-Site Product Matching", size=10, bold=True, space_after=0)

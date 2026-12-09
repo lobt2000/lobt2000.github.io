@@ -101,6 +101,54 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    id: 'anitube-personal',
+    title: 'AniTube Personal',
+    period: 'November 2026 – Present',
+    domain: 'Mobile',
+    summary:
+      'Personal Android (Expo) helper for anitube.in.ua — track ongoing titles, local notifications on new episodes, in-app WebView watch, and simple recommendations.',
+    tech: [
+      'Expo',
+      'React Native',
+      'TypeScript',
+      'SQLite',
+      'WebView',
+      'Push notifications',
+      'Background fetch',
+    ],
+    highlights: [
+      'Built sideload-only Expo/React Native Android app with ongoing list, NEW badges, and site search/add-by-URL.',
+      'Local notifications + best-effort background fetch when episode counts increase.',
+      'In-app WebView playback plus history and “For You” recommendations from similar titles.',
+    ],
+    source: 'personal',
+    featured: true,
+  },
+  {
+    id: 'grocery-cards',
+    title: 'grocery-cards',
+    period: 'December 2026 – Present',
+    domain: 'Mobile',
+    summary:
+      'Personal Android (Expo) checkout wallet for Silpo + ATB — loyalty QR/barcodes at the till, SecureStore credentials, and on-device SQLite ready for purchase-history sync.',
+    tech: [
+      'Expo',
+      'React Native',
+      'TypeScript',
+      'SQLite',
+      'SecureStore',
+      'OAuth PKCE',
+      'QR / barcode',
+    ],
+    highlights: [
+      'Dual-card checkout UI with fullscreen QR/barcode and raised brightness.',
+      'Silpo OAuth (PKCE) → loyalty card payload; ATB paste-for-now; tokens in SecureStore.',
+      'SQLite receipts/items schema for later “often buy ↔ promo” matching once APIs sync.',
+    ],
+    source: 'personal',
+    featured: true,
+  },
+  {
     id: 'ua-pricewatch',
     title: 'ua-pricewatch',
     period: 'January 2026 – Present',
@@ -346,6 +394,8 @@ const WORK_ORDER = [
 ]
 
 const PET_ORDER = [
+  'grocery-cards',
+  'anitube-personal',
   'ua-pricewatch',
   'club4catalog',
   'virtual-try-on',

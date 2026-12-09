@@ -50,6 +50,8 @@ describe('projects data', () => {
         'ua-pricewatch',
         'club4catalog',
         'virtual-try-on',
+        'anitube-personal',
+        'grocery-cards',
       ]),
     )
   })
@@ -65,13 +67,15 @@ describe('projects data', () => {
     )
   })
 
-  it('orders work WIZDI, CardSnacks first and pet AI projects first', () => {
+  it('orders work WIZDI, CardSnacks first and pet mobile + AI projects first', () => {
     expect(getWorkProjects().slice(0, 3).map((p) => p.id)).toEqual([
       'wizdi',
       'cardsnacks',
       'botsi',
     ])
-    expect(getPetProjects().slice(0, 3).map((p) => p.id)).toEqual([
+    expect(getPetProjects().slice(0, 5).map((p) => p.id)).toEqual([
+      'grocery-cards',
+      'anitube-personal',
       'ua-pricewatch',
       'club4catalog',
       'virtual-try-on',
