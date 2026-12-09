@@ -35,6 +35,7 @@ describe('projects data', () => {
     expect(ids).toEqual(
       expect.arrayContaining([
         'botsi',
+        'cardsnacks',
         'ghouse',
         'money',
         'pc-checkers',
@@ -46,6 +47,9 @@ describe('projects data', () => {
         'aleph',
         'medvisit',
         'admin-tool',
+        'ua-pricewatch',
+        'club4catalog',
+        'virtual-try-on',
       ]),
     )
   })
@@ -61,14 +65,16 @@ describe('projects data', () => {
     )
   })
 
-  it('orders work Botsi, GHOUSE first and pet Money, PC-checkers first', () => {
-    expect(getWorkProjects().slice(0, 2).map((p) => p.id)).toEqual([
+  it('orders work WIZDI, CardSnacks first and pet AI projects first', () => {
+    expect(getWorkProjects().slice(0, 3).map((p) => p.id)).toEqual([
+      'wizdi',
+      'cardsnacks',
       'botsi',
-      'ghouse',
     ])
-    expect(getPetProjects().slice(0, 2).map((p) => p.id)).toEqual([
-      'money',
-      'pc-checkers',
+    expect(getPetProjects().slice(0, 3).map((p) => p.id)).toEqual([
+      'ua-pricewatch',
+      'club4catalog',
+      'virtual-try-on',
     ])
   })
 })

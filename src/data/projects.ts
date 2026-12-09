@@ -33,12 +33,37 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    id: 'cardsnacks',
+    title: 'CardSnacks',
+    period: 'September 2026 – Present · Binariks',
+    domain: 'Commerce',
+    summary:
+      'Shopify commerce app for personalized greeting cards and delivery flows — merchant Admin, storefront embed, webhooks/orders, and multi-channel delivery.',
+    tech: [
+      'Shopify',
+      'Remix',
+      'React',
+      'TypeScript',
+      'Polaris',
+      'Admin GraphQL',
+      'Liquid',
+      'Webhooks',
+    ],
+    highlights: [
+      'Built merchant Admin UI with Polaris and Admin GraphQL.',
+      'Theme Liquid embed for storefront integration.',
+      'Webhooks/orders pipelines and QR/email/SMS delivery with prod vs staging app deploys.',
+    ],
+    source: 'work',
+    featured: true,
+  },
+  {
     id: 'ghouse',
     title: 'GHOUSE',
-    period: 'January 2025 – November 2025',
-    domain: 'Config',
+    period: 'January 2025 – November 2025 · Binariks',
+    domain: 'Commerce',
     summary:
-      'Construction configuration platform connecting building companies with customers — product catalogues, interactive home customization, and real-time project cost calculation.',
+      'Construction configuration / commerce platform connecting building companies with customers — product catalogues, interactive home customization, and real-time project cost calculation.',
     tech: ['React', 'Next.js', 'MUI', 'Prisma', 'Medusa', 'Supabase'],
     highlights: [
       'Built the front end — catalogues, interactive home customization and real-time project cost calculation.',
@@ -78,7 +103,7 @@ export const projects: Project[] = [
   {
     id: 'ua-pricewatch',
     title: 'ua-pricewatch',
-    period: '2026',
+    period: 'January 2026 – Present',
     domain: 'AI',
     summary:
       'Paste a product link from a Ukrainian electronics store and the tool finds the same product on other stores to compare prices.',
@@ -91,9 +116,25 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    id: 'club4catalog',
+    title: 'club4catalog',
+    period: 'September 2026 – October 2026',
+    domain: 'AI',
+    summary:
+      'Personal tooling for Club 4 Paws: scrape and normalize subscription-eligible products into structured CSV (per-variant rows, subscription flag, availability).',
+    tech: ['Python', 'Playwright', 'CDP', 'CSV export'],
+    highlights: [
+      'Built a Python CLI scraper with Playwright and CDP browser automation.',
+      'Handles Cloudflare challenges via real Chrome CDP sessions.',
+      'Exports structured catalog data for subscription assortment analysis.',
+    ],
+    source: 'personal',
+    featured: true,
+  },
+  {
     id: 'virtual-try-on',
     title: 'Virtual Try-On',
-    period: '2026',
+    period: 'March 2026 – August 2026',
     domain: 'AI',
     summary:
       'Upload a photo of yourself and a photo of a garment; the app generates an image of you wearing it, fitted to your body.',
@@ -206,12 +247,10 @@ export const projects: Project[] = [
     period: 'July 2026 – Present · Binariks',
     domain: 'Learning',
     summary:
-      'Interactive learning platform for teachers and students — hybrid activities, materials, and iframe integrations from external exercise providers with role-based access. Current focus: productionizing AI-generated client prototypes.',
+      'Interactive learning platform empowering teachers and students (Israel): hybrid activities, tools, materials and traditional study methods; iframe integrations with external exercise platforms; roles and permissions for controlled access. Currently turn AI-generated client prototypes into production features.',
     tech: [
       'Angular',
       'TypeScript',
-      'Cursor',
-      'Claude Code',
       'ASP.NET Core',
       'Entity Framework Core',
       '.NET',
@@ -219,14 +258,17 @@ export const projects: Project[] = [
       'MongoDB',
       'Redis',
       'Node.js',
+      'SOA',
       'xAPI',
       'LRS',
+      'Cursor',
+      'Claude Code',
     ],
     highlights: [
-      'Take AI-generated features (Cursor, Claude) to production — structure, types, error handling, APIs, auth, roles and database.',
-      'Bridge vibe-coded prototypes into a stable product for non-technical users.',
-      'Maintain a per-project LLM wiki for shared agent and team context.',
-      'Integrated external learning platforms; built reusable Angular components.',
+      'Currently turn AI-generated prototypes from a vibe-coding client into production features — structure, types, error handling, APIs, auth, roles and database.',
+      'Bridge vibe-coded prototypes into a stable product for non-technical users; maintain a per-project LLM wiki.',
+      'Hybrid learning UI with thousands of activities/tools/materials and iframe integrations from external platforms.',
+      'Role-based access and permissions for controlled, efficient feature access.',
     ],
     source: 'work',
     featured: true,
@@ -292,21 +334,23 @@ export function orderedByIds(ids: string[]): Project[] {
 }
 
 const WORK_ORDER = [
+  'wizdi',
+  'cardsnacks',
   'botsi',
   'ghouse',
   'maltzah',
   'eatstreat',
-  'wizdi',
   'aleph',
   'medvisit',
   'admin-tool',
 ]
 
 const PET_ORDER = [
+  'ua-pricewatch',
+  'club4catalog',
+  'virtual-try-on',
   'money',
   'pc-checkers',
-  'ua-pricewatch',
-  'virtual-try-on',
   'talenttrace',
   'kindergarten',
 ]

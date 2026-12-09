@@ -21,6 +21,7 @@ export const skillGroups: SkillGroup[] = [
       'Angular',
       'React',
       'Next.js',
+      'Remix',
       'Ionic',
       'Node.js',
       'NestJS',
@@ -38,6 +39,7 @@ export const skillGroups: SkillGroup[] = [
       'Bootstrap',
       'Angular Material',
       'MUI',
+      'Polaris',
     ],
   },
   {

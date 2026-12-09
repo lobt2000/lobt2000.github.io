@@ -90,7 +90,9 @@ def main():
     title.alignment = WD_ALIGN_PARAGRAPH.CENTER
     title.paragraph_format.space_after = Pt(3)
     set_run_font(
-        title.add_run("Full-Stack Engineer (AI / LLM) · Angular, React, Node.js"),
+        title.add_run(
+            "Senior Frontend / Full-Stack Engineer · Angular · React · TypeScript · Shopify"
+        ),
         size=11,
         bold=True,
         color=RGBColor(0x33, 0x33, 0x33),
@@ -120,13 +122,12 @@ def main():
     heading(doc, "Professional Summary")
     body(
         doc,
-        "Full-Stack Engineer with 5+ years of production experience in TypeScript, Angular, "
-        "React and Node.js. Currently turns AI-generated prototypes from a vibe-coding client "
-        "into production features and builds LLM-powered tools: cross-site product matching "
-        "with Gemini API and a multimodal virtual try-on pipeline. Works AI-native every day "
-        "with Cursor and Claude Code, keeping a per-project LLM wiki as shared context for "
-        "agents and the team. Takes vague business ideas to a working MVP — UI, API, database "
-        "and deployment — with a background in SaaS monetization, A/B testing and analytics.",
+        "Senior Frontend / Full-Stack Engineer with 5+ years of production experience in "
+        "TypeScript, Angular, React and Node.js. Currently on WIZDI, turns AI-generated "
+        "prototypes into production features, and on CardSnacks ships Shopify merchant Admin "
+        "(Polaris), Liquid embeds, webhooks/orders and delivery flows. Builds LLM tools: "
+        "Gemini product matching, multimodal try-on, and structured catalog scrapers. Works "
+        "AI-native with Cursor and Claude Code, keeping a per-project LLM wiki as shared context.",
         size=10,
         space_after=4,
     )
@@ -146,12 +147,14 @@ def main():
     skill_line(
         doc,
         "Front-End: ",
-        "Angular, React, Next.js, Ionic, RxJS, NgRx, Redux/RTK, Angular Material, MUI, Bootstrap",
+        "Angular, React, Next.js, Remix, Ionic, RxJS, NgRx, Redux/RTK, Angular Material, MUI, "
+        "Polaris, Bootstrap",
     )
     skill_line(
         doc,
         "Back-End: ",
-        "Node.js, NestJS, Fastify, Express, REST, WebSockets, JWT, Firebase, Medusa, Shopify, Stripe",
+        "Node.js, NestJS, Fastify, Express, REST, WebSockets, JWT, Firebase, Medusa, "
+        "Shopify (Admin GraphQL, Liquid, webhooks), Stripe",
     )
     skill_line(
         doc,
@@ -172,7 +175,7 @@ def main():
     for item in [
         "WIZDI: take AI-generated features (Cursor, Claude) to production — structure, types, error handling, APIs, auth, roles and database.",
         "Bridge AI-generated prototypes into a stable product used by non-technical people.",
-        "Shopify: build commerce integrations — catalogue, storefront and admin flows.",
+        "Shopify / CardSnacks: merchant Admin (Polaris), Liquid embeds, webhooks/orders, delivery flows (email/SMS/QR), dual-env deploys.",
         "Maintain a per-project LLM wiki so AI agents and teammates share the same context.",
     ]:
         bullet(doc, item)
@@ -226,7 +229,15 @@ def main():
         doc,
         "Paste a product link from a Ukrainian electronics store and find the same product on other stores to compare prices. Uses Gemini to match messy titles across stores.",
         size=10,
-        space_after=4,
+        space_after=3,
+    )
+    body(doc, "club4catalog — Subscription Catalog Scraper", size=10, bold=True, space_after=0)
+    body(doc, "Python · Playwright · CDP · CSV export", size=9.5, space_after=1)
+    body(
+        doc,
+        "Scrape and normalize Club 4 Paws subscription-eligible products into structured CSV; CDP Chrome sessions for Cloudflare.",
+        size=10,
+        space_after=3,
     )
     body(doc, "Virtual Try-On — Multimodal Image Pipeline", size=10, bold=True, space_after=0)
     body(doc, "Multimodal image generation · TypeScript", size=9.5, space_after=1)
@@ -240,19 +251,31 @@ def main():
     heading(doc, "Selected Projects")
     projects = [
         (
-            "The Money — Fintech | Jun 2024 – Oct 2024",
-            "Node.js, Fastify, TypeScript, Angular, PostgreSQL, Docker, JWT",
-            "E-wallet and P2P transfers end to end: registration, frozen-funds transfers, chat, schema and Dockerized CI.",
+            "WIZDI — Interactive Learning Platform | Jul 2026 – Present",
+            "Angular, ASP.NET Core, EF Core, .NET, SQL Server, MongoDB, Redis, Node.js, xAPI, LRS, SOA",
+            "Interactive learning for teachers/students (Israel): hybrid activities, iframe integrations, roles/permissions. "
+            "Currently turn AI-generated prototypes from a vibe-coding client into production features "
+            "(structure, types, error handling, APIs, auth, roles, DB) and keep a per-project LLM wiki.",
         ),
         (
-            "GHOUSE — Construction Config | Jan 2025 – Nov 2025",
-            "React, Next.js, Prisma, Medusa, Supabase",
-            "Catalogues, interactive customization and real-time cost calculation; Medusa + Supabase.",
+            "CardSnacks — Shopify Commerce App | Sep 2026 – Present",
+            "Remix, React, Shopify Admin GraphQL, Polaris, Liquid",
+            "Merchant Admin, Liquid embeds, webhooks/orders, QR/email/SMS delivery, prod vs staging deploys.",
         ),
         (
             "Botsi — SaaS Monetization | Feb 2025 – Aug 2026",
             "Angular, NestJS, TypeORM, PostgreSQL, ClickHouse, Stripe",
             "Paywall Builder, A/B testing, billing integrations and RBAC.",
+        ),
+        (
+            "GHOUSE — Construction Config / Commerce | Jan 2025 – Nov 2025",
+            "React, Next.js, Prisma, Medusa, Supabase",
+            "Catalogues, interactive customization and real-time cost calculation; Medusa + Supabase.",
+        ),
+        (
+            "The Money — Fintech | Jun 2024 – Oct 2024",
+            "Node.js, Fastify, TypeScript, Angular, PostgreSQL, Docker, JWT",
+            "E-wallet and P2P transfers end to end: registration, frozen-funds transfers, chat, schema and Dockerized CI.",
         ),
         (
             "EatStreat — Restaurant Delivery | Binariks",

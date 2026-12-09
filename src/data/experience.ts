@@ -1,6 +1,6 @@
 import type { Role } from './types'
 
-/** Experience ordered current-first; synced from CV (Oct 16, 2026). */
+/** Experience ordered current-first; synced from CV (Dec 9, 2026). */
 export const experience: Role[] = [
   {
     id: 'binariks-senior-fe',
@@ -10,14 +10,14 @@ export const experience: Role[] = [
     period: 'August 2026 – Present',
     employment: 'Full-time',
     summary:
-      'Take AI-generated client prototypes to production and build commerce integrations — bridging vibe-coded features into a stable product with shared LLM project context.',
+      'Take AI-generated client prototypes to production and build Shopify commerce integrations — bridging vibe-coded features into a stable product with shared LLM project context.',
     responsibilities: [
       'WIZDI (since Jul 2026): take features the client generates with AI assistants (Cursor, Claude) and bring them to production — refactor structure, add types and error handling, connect to existing APIs, auth, roles and database, ship.',
       'Act as the bridge between AI-generated prototypes and a stable product used by non-technical people.',
-      'Shopify (since Sep 2026): build integrations and internal features on top of commerce — catalogue, storefront and admin flows.',
+      'Shopify / CardSnacks (since Sep 2026): merchant Admin (Polaris), theme Liquid embeds, webhooks/orders, delivery flows (email/SMS/QR), prod vs staging app deploys.',
       'Maintain a per-project LLM wiki (architecture, conventions, deployment, pitfalls) so AI agents and teammates share the same context.',
     ],
-    relatedProjectIds: ['wizdi'],
+    relatedProjectIds: ['wizdi', 'cardsnacks'],
   },
   {
     id: 'binariks-fe-mid',

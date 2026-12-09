@@ -1,5 +1,5 @@
 # Bohdan Kolodii
-Full-Stack Engineer (AI / LLM) · Angular, React, Node.js
+Senior Frontend / Full-Stack Engineer · Angular · React · TypeScript · Shopify
 
 Lviv, Ukraine | Open to Remote
 bkolodiy20013@gmail.com | +38 097 130 2656
@@ -11,7 +11,7 @@ Portfolio: https://lobt2000.github.io/
 
 ## Professional Summary
 
-Full-Stack Engineer with 5+ years of production experience in TypeScript, Angular, React and Node.js. Currently turns AI-generated prototypes from a vibe-coding client into production features and builds LLM-powered tools: cross-site product matching with Gemini API and a multimodal virtual try-on pipeline. Works AI-native every day with Cursor and Claude Code, keeping a per-project LLM wiki as shared context for agents and the team. Takes vague business ideas to a working MVP — UI, API, database and deployment — with a background in SaaS monetization, A/B testing and analytics.
+Senior Frontend / Full-Stack Engineer with 5+ years of production experience in TypeScript, Angular, React and Node.js. Currently on **WIZDI**, turns AI-generated prototypes from a vibe-coding client into production features — refactor, types, error handling, APIs, auth, roles and database — and on **CardSnacks** ships Shopify merchant Admin (Polaris), Liquid storefront embeds, webhooks/orders and delivery flows. Builds LLM-powered tools: cross-site product matching with Gemini API, a multimodal virtual try-on pipeline, and structured catalog scrapers. Works AI-native every day with Cursor and Claude Code, keeping a per-project LLM wiki as shared context for agents and the team.
 
 ## Skills
 
@@ -19,9 +19,9 @@ AI & LLM: Gemini API, prompt engineering, structured output (JSON), multimodal i
 
 Languages: TypeScript, JavaScript, HTML5, CSS3, SCSS/SASS/LESS, Python (basic), C# (basic)
 
-Front-End: Angular, React, Next.js, Ionic, RxJS, NgRx, Redux/RTK, Angular Material, MUI, Bootstrap, Web Workers, Chart.js, AmCharts
+Front-End: Angular, React, Next.js, Remix, Ionic, RxJS, NgRx, Redux/RTK, Angular Material, MUI, Polaris, Bootstrap, Web Workers, Chart.js, Amcharts
 
-Back-End: Node.js, NestJS, Fastify, Express, REST, WebSockets, JWT, Firebase, Medusa, Shopify, Stripe
+Back-End: Node.js, NestJS, Fastify, Express, REST, WebSockets, JWT, Firebase, Medusa, Shopify (Admin GraphQL, Liquid, webhooks), Stripe
 
 Data: PostgreSQL, MongoDB, MySQL, SQL Server, Redis, ClickHouse, Supabase, Prisma, TypeORM
 
@@ -34,7 +34,7 @@ Delivery: Git, Docker, GitHub Actions, Azure DevOps, AWS, CI/CD, Jasmine, Protra
 **Senior Frontend Developer** | Full-time | August 2026 – Present
 - WIZDI (since Jul 2026): take features the client generates with AI assistants (Cursor, Claude) and bring them to production — refactor structure, add types and error handling, connect to existing APIs, auth, roles and database, ship.
 - Act as the bridge between AI-generated prototypes and a stable product used by non-technical people.
-- Shopify (since Sep 2026): build integrations and internal features on top of commerce — catalogue, storefront and admin flows.
+- Shopify / CardSnacks (since Sep 2026): merchant Admin (Polaris), theme Liquid embeds, webhooks/orders, delivery flows (email/SMS/QR), prod vs staging app deploys.
 - Maintain a per-project LLM wiki (architecture, conventions, deployment, pitfalls) so AI agents and teammates share the same context.
 
 **Middle Frontend Developer** | Full-time | November 2025 – July 2026
@@ -45,7 +45,7 @@ Delivery: Git, Docker, GitHub Actions, Azure DevOps, AWS, CI/CD, Jasmine, Protra
 - Wrote detailed tickets for front-end and back-end teams, speeding up bug fixing and feature delivery.
 
 **Middle Full-Stack Software Engineer** | Contract | January 2025 – November 2025
-- GHOUSE: built the front end of a construction configuration platform — catalogues, interactive home customization and real-time project cost calculation (React, Next.js, MUI).
+- GHOUSE: built the front end of a construction configuration / commerce platform — catalogues, interactive home customization and real-time project cost calculation (React, Next.js, MUI).
 - Integrated Medusa commerce workflows and Supabase auth and data, with Prisma on the data layer.
 
 **Trainee → Junior → Middle Angular Software Engineer** | Full-time | February 2021 – January 2025
@@ -78,6 +78,12 @@ Paste a product link from a Ukrainian electronics store and the tool finds the s
 - Collects product data from external sites and normalizes it for comparison.
 - Uses Gemini API to interpret messy product titles and match the same model across stores with different naming.
 
+### club4catalog — Subscription Catalog Scraper
+Python · Playwright · CDP · CSV export
+Personal tooling for Club 4 Paws: scrape and normalize subscription-eligible products into structured CSV (per-variant rows, subscription flag, availability).
+- Built a Python CLI scraper with Playwright and CDP browser automation.
+- Handles Cloudflare challenges via real Chrome CDP sessions.
+
 ### Virtual Try-On — Multimodal Image Pipeline
 Multimodal image generation · TypeScript
 Upload a photo of yourself and a photo of a garment; the app generates an image of you wearing it, fitted to your body.
@@ -85,17 +91,21 @@ Upload a photo of yourself and a photo of a garment; the app generates an image 
 
 ## Selected Projects
 
-**The Money — Fintech, full-stack** · Jun 2024 – Oct 2024 · Node.js, Fastify, TypeScript, Angular, PostgreSQL, Docker, JWT
-E-wallet and P2P transfers built end to end: registration, frozen-funds transfers, transaction lifecycle, real-time chat, PostgreSQL schema and Dockerized CI.
+**WIZDI — Interactive Learning Platform** · Jul 2026 – Present · Angular, ASP.NET Core, EF Core, .NET, SQL Server, MongoDB, Redis, Node.js, xAPI, LRS, SOA
+Leading interactive learning environment for teachers and students (Israel): hybrid activities, tools, materials and traditional study methods; iframe integrations with external exercise platforms; roles and permissions for controlled access.
+Currently take AI-generated prototypes from a vibe-coding client (Cursor, Claude) to production — structure, types, error handling, APIs, auth, roles and database — and maintain a per-project LLM wiki for shared agent/team context.
 
-**GHOUSE — Construction Configuration Platform** · Jan 2025 – Nov 2025 · React, Next.js, Prisma, Medusa, Supabase
-Catalogues, interactive home customization and real-time project cost calculation; Medusa commerce workflows and Supabase auth and data.
+**CardSnacks — Shopify Commerce App** · Sep 2026 – Present · Remix, React, Shopify Admin GraphQL, Polaris, Liquid
+Personalized greeting cards and delivery flows: merchant Admin UI, theme Liquid embed, webhooks/orders, QR/email/SMS delivery, prod vs staging deploys.
 
 **Botsi — SaaS Monetization Dashboard** · Feb 2025 – Aug 2026 · Angular, NestJS, TypeORM, PostgreSQL, ClickHouse, Stripe
 Subscriptions, paywalls, pricing, A/B testing and RBAC; full-stack Paywall Builder and billing integrations.
 
-**Maltzah — Manufacturing Operations** · Angular, RxJS, MySQL, Redis, AWS
-Operations UI for orders, production, payments, delivery and permissions; invoice generation and performance fixes.
+**GHOUSE — Construction Configuration Platform** · Jan 2025 – Nov 2025 · React, Next.js, Prisma, Medusa, Supabase
+Catalogues, interactive home customization and real-time project cost calculation; Medusa commerce workflows and Supabase auth and data.
+
+**The Money — Fintech, full-stack** · Jun 2024 – Oct 2024 · Node.js, Fastify, TypeScript, Angular, PostgreSQL, Docker, JWT
+E-wallet and P2P transfers built end to end: registration, frozen-funds transfers, transaction lifecycle, real-time chat, PostgreSQL schema and Dockerized CI.
 
 **EatStreat — Restaurant Delivery** · AngularJS, Angular, Ionic, NgRx, AWS
 iPad ordering platform; migrated legacy AngularJS features to Angular.
